@@ -203,7 +203,7 @@
         width: 130px;
     }
     .overallplot img{
-        content: url(/img/plotpics/mobilemainplot.jpg);
+        content: url(img/plotpics/mobilemainplot.jpg);
     }
 
 }
