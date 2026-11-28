@@ -468,7 +468,7 @@ export const panelContent = [
     {
         nameEng:"Badely",
         nameJP:"バエド-リ",
-        age:"40",
+        age:"52",
         affiliation:"Gov of Atlantis",
         frontBackPix:[
             "img/placeholders/front_view.png",
@@ -511,7 +511,7 @@ export const panelContent = [
     },
     {
         nameEng:"musashi",
-        nameJP:"",
+        nameJP:"むさし",
         age:"",
         affiliation:"",
         frontBackPix:[
@@ -526,7 +526,7 @@ export const panelContent = [
     },
     {
         nameEng:"codec",
-        nameJP:"",
+        nameJP:"コデック",
         age:"",
         affiliation:"",
         frontBackPix:[
@@ -541,7 +541,7 @@ export const panelContent = [
     },
     {
         nameEng:"mocha",
-        nameJP:"",
+        nameJP:"モッカ",
         age:"",
         affiliation:"",
         frontBackPix:[
@@ -556,7 +556,7 @@ export const panelContent = [
     },
     {
         nameEng:"cheesecake",
-        nameJP:"",
+        nameJP:"チーズケーキ",
         age:"",
         affiliation:"",
         frontBackPix:[
@@ -571,7 +571,7 @@ export const panelContent = [
     },
     {
         nameEng:"lime",
-        nameJP:"",
+        nameJP:"ライム",
         age:"",
         affiliation:"",
         frontBackPix:[
@@ -586,7 +586,7 @@ export const panelContent = [
     },
     {
         nameEng:"bones",
-        nameJP:"",
+        nameJP:"ボンス",
         age:"",
         affiliation:"",
         frontBackPix:[
@@ -601,7 +601,7 @@ export const panelContent = [
     },
     {
         nameEng:"maple",
-        nameJP:"",
+        nameJP:"メープル",
         age:"",
         affiliation:"",
         frontBackPix:[
@@ -616,7 +616,7 @@ export const panelContent = [
     },
     {
         nameEng:"cuupo",
-        nameJP:"",
+        nameJP:"クウポ",
         age:"",
         affiliation:"",
         frontBackPix:[

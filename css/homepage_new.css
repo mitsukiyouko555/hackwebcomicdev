@@ -202,7 +202,10 @@
     .expressionpix > img{
         width: 130px;
     }
-    
+    .overallplot img{
+        content: url(/img/plotpics/mobilemainplot.jpg);
+    }
+
 }
 
 .panel hr {
@@ -212,3 +215,5 @@
     opacity: 0.5;              /* Optional: softens it slightly */
     margin: 1.5em 0;           /* Adds clean spacing above and below */
 }
+
+
