@@ -202,9 +202,6 @@
     .expressionpix > img{
         width: 130px;
     }
-    .overallplot img{
-        content: url(../img/plotpics/mobilemainplot.jpg);
-    }
 
 }
 

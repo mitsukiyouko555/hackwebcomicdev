@@ -25,19 +25,21 @@ export const displayOrder = [
     "lexo",
     "badely",
     "gillian",
-    "inko",
-    "musashi",
+    // "inko",
+    // "musashi",
     "codec",
     "chillaeh",
     "diamondi",
-    "mocha",
-    "cheesecake",
-    "lime",
-    "layara",
-    "apollomaes",
     "bones",
     "maple",
     "cuupo",
+    "lond",
+    "layara",
+    "apollomaes",
+    "mocha",
+    "cheesecake",
+    "lime",
+    "ez",
     "vaelhiem",
 ]
 
@@ -617,6 +619,38 @@ export const panelContent = [
     {
         nameEng:"cuupo",
         nameJP:"クウポ",
+        age:"",
+        affiliation:"",
+        frontBackPix:[
+            "img/placeholders/front_view.png",
+            "img/placeholders/back_view.png"
+        ],
+        about:[
+            "Paragraph 1",
+            "Paragraph 2",
+            "and so on."
+        ],
+    },
+
+    {
+        nameEng:"lond",
+        nameJP:"",
+        age:"",
+        affiliation:"",
+        frontBackPix:[
+            "img/placeholders/front_view.png",
+            "img/placeholders/back_view.png"
+        ],
+        about:[
+            "Paragraph 1",
+            "Paragraph 2",
+            "and so on."
+        ],
+    },
+
+        {
+        nameEng:"ez",
+        nameJP:"",
         age:"",
         affiliation:"",
         frontBackPix:[
