@@ -58,8 +58,8 @@ document.addEventListener("DOMContentLoaded",() =>{
     characterData.forEach(({charName, char}) => {
         const avatar = `img/avatars/${charName}_avatar.gif`;
         const avatarHover = `img/avatars/${charName}_avatar_hover.gif`;
-        const placeholder = "img/placeholders/hexagon.gif"
-        const image = char ? (avatar ? avatar: placeholder) : placeholder;
+        // const placeholder = "img/placeholders/hexagonPlaceholder.gif";
+        // const image = char ? (avatar ? avatar: placeholder) : placeholder;
 
 
         const hexElement = document.createElement('div')
@@ -67,7 +67,7 @@ document.addEventListener("DOMContentLoaded",() =>{
         hexElement.dataset.character = charName;
 
 
-        hexElement.innerHTML =`<img src="${avatar}" class="hexagons" onerror="this.src='img/placeholders/hexagon.gif'">`
+        hexElement.innerHTML =`<img src="${avatar}" class="hexagons" onerror="this.src='img/placeholders/hexagonPlaceholder.gif'">`
 
         if (char){
             hexElement.addEventListener('mouseenter', () =>{

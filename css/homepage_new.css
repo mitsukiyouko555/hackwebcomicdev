@@ -176,6 +176,15 @@
     text-align: center;
 }
 
+.centertext{
+    font-style: italic;
+    font-size: larger;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
 /* @media (max-width: 800px){
 
 } */

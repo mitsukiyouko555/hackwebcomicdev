@@ -28,14 +28,14 @@ export const displayOrder = [
     // "inko",
     // "musashi",
     "codec",
-    "chillaeh",
-    "diamondi",
+    "chillaeh", //add
+    "diamondi", //add
     "bones",
-    "maple",
+    "maple", 
     "cuupo",
     "lond",
-    "layara",
-    "apollomaes",
+    "layara", //add
+    "apollomaes", //add
     "mocha",
     "cheesecake",
     "lime",
@@ -428,7 +428,7 @@ export const panelContent = [
         nameEng:"Boshi",
         nameJP:"ボシ",
         age:"14",
-        affiliation:"",
+        affiliation:"The Hackerland Group",
         frontBackPix:[
             "img/placeholders/front_view.png",
             "img/placeholders/back_view.png"
@@ -484,8 +484,8 @@ export const panelContent = [
     {
         nameEng:"gillian",
         nameJP:"ギリアン",
-        age:"",
-        affiliation:"",
+        age:"23",
+        affiliation:"Gov of Atlantis",
         frontBackPix:[
             "img/placeholders/front_view.png",
             "img/placeholders/back_view.png"
@@ -498,9 +498,9 @@ export const panelContent = [
     },
     {
         nameEng:"inko",
-        nameJP:"",
+        nameJP:"19",
         age:"",
-        affiliation:"",
+        affiliation:"Gov of Atlantis",
         frontBackPix:[
             "img/placeholders/front_view.png",
             "img/placeholders/back_view.png"
@@ -514,8 +514,8 @@ export const panelContent = [
     {
         nameEng:"musashi",
         nameJP:"むさし",
-        age:"",
-        affiliation:"",
+        age:"28",
+        affiliation:"None",
         frontBackPix:[
             "img/placeholders/front_view.png",
             "img/placeholders/back_view.png"
@@ -529,8 +529,8 @@ export const panelContent = [
     {
         nameEng:"codec",
         nameJP:"コデック",
-        age:"",
-        affiliation:"",
+        age:"???",
+        affiliation:"None",
         frontBackPix:[
             "img/placeholders/front_view.png",
             "img/placeholders/back_view.png"
@@ -544,8 +544,8 @@ export const panelContent = [
     {
         nameEng:"mocha",
         nameJP:"モッカ",
-        age:"",
-        affiliation:"",
+        age:"23",
+        affiliation:"Sword Family Mafia",
         frontBackPix:[
             "img/placeholders/front_view.png",
             "img/placeholders/back_view.png"
@@ -559,8 +559,8 @@ export const panelContent = [
     {
         nameEng:"cheesecake",
         nameJP:"チーズケーキ",
-        age:"",
-        affiliation:"",
+        age:"20",
+        affiliation:"Sword Family Mafia",
         frontBackPix:[
             "img/placeholders/front_view.png",
             "img/placeholders/back_view.png"
@@ -574,8 +574,8 @@ export const panelContent = [
     {
         nameEng:"lime",
         nameJP:"ライム",
-        age:"",
-        affiliation:"",
+        age:"18",
+        affiliation:"Sword Family Mafia",
         frontBackPix:[
             "img/placeholders/front_view.png",
             "img/placeholders/back_view.png"
@@ -589,8 +589,8 @@ export const panelContent = [
     {
         nameEng:"bones",
         nameJP:"ボンス",
-        age:"",
-        affiliation:"",
+        age:"23",
+        affiliation:"Gun Family Mafia",
         frontBackPix:[
             "img/placeholders/front_view.png",
             "img/placeholders/back_view.png"
@@ -604,8 +604,8 @@ export const panelContent = [
     {
         nameEng:"maple",
         nameJP:"メープル",
-        age:"",
-        affiliation:"",
+        age:"20",
+        affiliation:"Gun Family Mafia",
         frontBackPix:[
             "img/placeholders/front_view.png",
             "img/placeholders/back_view.png"
@@ -619,8 +619,8 @@ export const panelContent = [
     {
         nameEng:"cuupo",
         nameJP:"クウポ",
-        age:"",
-        affiliation:"",
+        age:"17",
+        affiliation:"Gun Family Mafia",
         frontBackPix:[
             "img/placeholders/front_view.png",
             "img/placeholders/back_view.png"
@@ -634,9 +634,9 @@ export const panelContent = [
 
     {
         nameEng:"lond",
-        nameJP:"",
-        age:"",
-        affiliation:"",
+        nameJP:"ロンッド",
+        age:"18",
+        affiliation:"Gun Family Mafia",
         frontBackPix:[
             "img/placeholders/front_view.png",
             "img/placeholders/back_view.png"
@@ -650,9 +650,71 @@ export const panelContent = [
 
         {
         nameEng:"ez",
-        nameJP:"",
-        age:"",
-        affiliation:"",
+        nameJP:"エッズ",
+        age:"17",
+        affiliation:"Sword Family Mafia",
+        frontBackPix:[
+            "img/placeholders/front_view.png",
+            "img/placeholders/back_view.png"
+        ],
+        about:[
+            "Paragraph 1",
+            "Paragraph 2",
+            "and so on."
+        ],
+    },
+
+        {
+        nameEng:"chillaeh",
+        nameJP:"チラエ",
+        age:"51",
+        affiliation:"Gun Family Mafia",
+        frontBackPix:[
+            "img/placeholders/front_view.png",
+            "img/placeholders/back_view.png"
+        ],
+        about:[
+            "Paragraph 1",
+            "Paragraph 2",
+            "and so on."
+        ],
+    },
+
+        {
+        nameEng:"diamondi",
+        nameJP:"ダイアモンディ",
+        age:"50",
+        affiliation:"Gun Family Mafia",
+        frontBackPix:[
+            "img/placeholders/front_view.png",
+            "img/placeholders/back_view.png"
+        ],
+        about:[
+            "Paragraph 1",
+            "Paragraph 2",
+            "and so on."
+        ],
+    },
+        {
+        nameEng:"layara",
+        nameJP:"ラヤラ",
+        age:"48",
+        affiliation:"Sword Family Mafia",
+        frontBackPix:[
+            "img/placeholders/front_view.png",
+            "img/placeholders/back_view.png"
+        ],
+        about:[
+            "Paragraph 1",
+            "Paragraph 2",
+            "and so on."
+        ],
+    },
+        {
+        nameEng:"apollomaes",
+        nameJP:"アポロマエス",
+        age:"47",
+        affiliation:"Sword Family Mafia",
         frontBackPix:[
             "img/placeholders/front_view.png",
             "img/placeholders/back_view.png"
