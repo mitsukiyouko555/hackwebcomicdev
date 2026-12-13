@@ -25,17 +25,15 @@ export const displayOrder = [
     "lexo",
     "badely",
     "gillian",
-    // "inko",
-    // "musashi",
     "codec",
-    "chillaeh", //add
-    "diamondi", //add
+    "chillaeh",
+    "diamondi",
     "bones",
     "maple", 
     "cuupo",
     "lond",
-    "layara", //add
-    "apollomaes", //add
+    "layara",
+    "apollomaes",
     "mocha",
     "cheesecake",
     "lime",
